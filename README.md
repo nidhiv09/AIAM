@@ -10,7 +10,7 @@ FastAPI backend for the health app that handles:
 
 This application requires a hardware device to get user health data.
 
-Hardware Device Document: https://docs.google.com/document/d/1jCtjUZlMCq8EOS6rEezqeu3t8Kw1eHbKTaZjXdLoMpY/edit?usp=sharing
+Hardware Device Document: https://drive.google.com/file/d/1FyTM0Pw4xq8qQBg3LNlcD6_upfRHf92O/view?usp=drive_link
 
 ## Tech Stack
 
